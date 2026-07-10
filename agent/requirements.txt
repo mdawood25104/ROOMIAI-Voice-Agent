@@ -1,0 +1,28 @@
+# RoomiAI - Project Dependencies
+
+# Web Framework
+fastapi
+uvicorn[standard]
+
+# Database (PostgreSQL + SQLAlchemy Async)
+sqlalchemy[asyncio]
+asyncpg
+
+# Data Validation
+pydantic[email]
+
+# Environment Variables
+python-dotenv
+
+# HTTP Client (for tools → API calls)
+httpx
+
+# LiveKit Voice Agent
+livekit-agents[mcp]
+livekit-plugins-silero
+livekit-plugins-deepgram
+livekit-plugins-groq
+
+# Google Calendar API
+google-api-python-client
+google-auth
